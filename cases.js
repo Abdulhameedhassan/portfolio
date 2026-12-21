@@ -3,10 +3,10 @@ window.PROFILE = {
   name_en: "Abdulhameed H. Khalifa",
   photo: "images/profile.jpg",
   cv: "cv.pdf",
-  title: "SEO Specialist | Junior GTM Engineer | AI Agents Builder — تكنيكال SEO واستراتيجية محتوى",
-  title_en: "SEO Specialist | Junior GTM Engineer | AI Agents Builder — Technical SEO & Content Strategy",
-  pitch: "أخصائي SEO في شركة Unique من 2024: سيو تقني وتحليل منافسين وبناء استراتيجيات نمو، وJunior GTM Engineer — ببني وكلاء AI عبر OpenCode.<br>Vibe Coder.",
-  pitch_en: "SEO Specialist at Unique Company since 2024: technical SEO, competitor analysis, and growth strategies — Junior GTM Engineer. I build AI agents with OpenCode.<br>Vibe coder.",
+  title: "SEO & GEO Specialist | Junior GTM Engineer | AI Agents Builder — تكنيكال SEO واستراتيجية محتوى",
+  title_en: "SEO & GEO Specialist | Junior GTM Engineer | AI Agents Builder — Technical SEO & Content Strategy",
+  pitch: "أخصائي SEO وGEO في شركة Unique من 2024: سيو تقني وتحليل منافسين وبناء استراتيجيات نمو، وJunior GTM Engineer — ببني وكلاء AI عبر OpenCode.<br>Vibe Coder.",
+  pitch_en: "SEO & GEO Specialist at Unique Company since 2024: technical SEO, competitor analysis, and growth strategies — Junior GTM Engineer. I build AI agents with OpenCode.<br>Vibe coder.",
   services: [
     { label: "On-Page SEO", label_en: "On-Page SEO", desc: "ووردبريس والبرمجة الخاصة (Next.js / PHP / HTML): المحتوى والعناوين والربط الداخلي", desc_en: "WordPress & custom-coded sites (Next.js / PHP / HTML): content, titles, and internal linking" },
     { label: "Off-Page SEO", label_en: "Off-Page SEO", desc: "ووردبريس والبرمجة الخاصة: بناء باك لينك وإشارات الثقة", desc_en: "WordPress & custom-coded sites: backlinks and authority signals" },
@@ -38,6 +38,76 @@ window.TOOLS = [
 ];
 
 window.CASES = [
+  {
+    id: "geo-ai-visibility-2026-q4",
+    client: "مشروع سري (GEO)",
+    client_en: "Confidential project (GEO)",
+    category: "GEO",
+    period: "2026",
+    challenge: "متابعة وتحسين الظهور في نتائج محركات/مساعدات الذكاء الاصطناعي (GEO) جنب SEO التقليدي.",
+    challenge_en: "Tracking and improving visibility in AI search/assistants (GEO) alongside traditional SEO.",
+    actions: [
+      "مراقبة مؤشرات الظهور في نتائج الذكاء الاصطناعي وتحليل الأداء",
+      "تحسين المحتوى والصفحات المستهدفة لدعم الظهور في AI Overviews/AI answers"
+    ],
+    actions_en: [
+      "Monitored AI visibility metrics and analyzed performance",
+      "Optimized content and target pages to support visibility in AI overviews/answers"
+    ],
+    metrics: [],
+    screenshots: ["images/geo-visibility-1.png", "images/geo-visibility-2.png", "images/geo-visibility-3.png"],
+    tools: ["GSC"],
+    date: "2026-12-20"
+  },
+  {
+    id: "google-ads-campaign-setup-paused-2026-q4",
+    client: "عميل سري",
+    client_en: "Confidential client",
+    category: "Paid",
+    period: "2026-12",
+    challenge: "تجهيز حملات Google Ads جديدة مع إيقافها مؤقتًا لحين موعد الإطلاق.",
+    challenge_en: "Set up new Google Ads campaigns and paused them temporarily until launch.",
+    actions: [
+      "تجهيز حملتين على Google Ads (إعداد الهيكل والإعلانات)",
+      "إيقاف الحملتين مؤقتًا حسب طلب العميل"
+    ],
+    actions_en: [
+      "Set up two Google Ads campaigns (structure and ads)",
+      "Paused both campaigns temporarily at the client's request"
+    ],
+    metrics: [],
+    screenshots: ["images/google-ads-campaign-setup-1.png", "images/google-ads-campaign-setup-2.png"],
+    tools: ["Google Ads"],
+    date: "2026-12-20"
+  },
+  {
+    id: "n8n-zoho-outreach-sender-2026-q4",
+    client: "مشروع شخصي (أتمتة Outreach)",
+    client_en: "Personal project (Outreach automation)",
+    category: "GTM",
+    period: "2026-12",
+    challenge: "أدوات إرسال الإيميلات المدفوعة (زي Smartlead) غالية، ومحتاج نظام Outreach أوتوماتيك بتكلفة أقل.",
+    challenge_en: "Paid outreach tools like Smartlead are expensive; needed a lower-cost automated outreach email system.",
+    actions: [
+      "بناء workflow على n8n لإرسال إيميلات أوتريتش عبر Zoho SMTP (بدون API مدفوع)",
+      "قراءة الليدز وقائمة الاستبعاد (Suppressed) من Google Sheets وتخطيط الباتش (Plan batch)",
+      "إرسال الإيميلات وتسجيل النتيجة في LOG وتحديث Google Sheets تلقائياً",
+      "إضافة وضع مراجعة (review) وCONFIG للتحكم قبل الإرسال"
+    ],
+    actions_en: [
+      "Built an n8n workflow to send outreach emails via Zoho SMTP (no paid API)",
+      "Reads leads and a suppression list from Google Sheets, then plans each batch",
+      "Sends emails, logs results, and updates Google Sheets automatically",
+      "Added a review mode and CONFIG for control before sending"
+    ],
+    metrics: [
+      { label: "بديل أرخص لـ", label_en: "Lower-cost alternative to", value: "Smartlead" },
+      { label: "قناة الإرسال", label_en: "Sending channel", value: "Zoho SMTP" }
+    ],
+    screenshots: ["images/n8n-outreach-sender-zoho.png"],
+    tools: ["n8n", "Zoho SMTP", "Google Sheets"],
+    date: "2026-12-20"
+  },
   {
     id: "zid-ecommerce-ga4-bounce-baseline-2026-q4",
     client: "متجر إلكتروني على زد (سري)",
@@ -166,11 +236,17 @@ window.CASES = [
     challenge_en: "Courses website getting all its traffic on an article about a free course it doesn't offer.",
     actions: [
       "تحسين صفحات الكورسات الفعلية لاستهداف استعلامات بنية شرائية",
-      "تحويل الترافيك لعملاء عبر فورم التجربة المجانية وإحالات واتساب"
+      "تحويل الترافيك لعملاء عبر فورم التجربة المجانية وإحالات واتساب",
+      "مراجعة وتعديل ملفات robots.txt وllms.txt وضبط إعدادات الزحف",
+      "مراجعة خريطة الموقع (Sitemap) والتأكد من سلامتها",
+      "إضافة صفحات سياسة الخصوصية والشروط والأحكام بعد ما اتأكدت إنها مفقودة"
     ],
     actions_en: [
       "Optimized the actual course pages for high-intent queries",
-      "Converted traffic into leads via the free-trial form and WhatsApp referrals"
+      "Converted traffic into leads via the free-trial form and WhatsApp referrals",
+      "Reviewed and updated robots.txt and llms.txt to improve crawl settings",
+      "Reviewed the sitemap for correctness",
+      "Added missing Privacy Policy and Terms & Conditions pages"
     ],
     metrics: [
       { label: "عملاء محتملون من فورم التجربة المجانية (سبتمبر)", label_en: "Leads from free-trial form (September)", value: "25" },
@@ -179,9 +255,9 @@ window.CASES = [
       { label: "متوسط CTR", label_en: "Avg CTR", value: "1.5%" },
       { label: "متوسط الموضع", label_en: "Avg Position", value: "11.4" }
     ],
-    screenshots: ["images/itqan.png"],
+    screenshots: ["images/itqan.png", "images/etqan-gsc-follow-up-2026-12.png"],
     tools: ["GSC"],
-    date: "2026-10-10"
+    date: "2026-12-20"
   },
   {
     id: "confidential-services-gsc-2026-q3",
@@ -217,7 +293,7 @@ window.CASES = [
       { label: "متوسط CTR (متابعة)", label_en: "Avg CTR (follow-up)", value: "1.6%" },
       { label: "متوسط الموضع (متابعة)", label_en: "Avg Position (follow-up)", value: "7" }
     ],
-    screenshots: ["images/client-gsc-clicks.png", "images/mansor-pagespeed-mobile-1.png", "images/mansor-pagespeed-mobile-2.png", "images/mansor-crawl-robotstxt-fix.png", "images/mansor-crawl-duplicate-code-fix.png", "images/mansor-gsc-follow-up.png"],
+    screenshots: ["images/client-gsc-clicks.png", "images/mansor-pagespeed-mobile-1.png", "images/mansor-pagespeed-mobile-2.png", "images/mansor-crawl-robotstxt-fix.png", "images/mansor-crawl-duplicate-code-fix.png", "images/mansor-gsc-follow-up.png", "images/almansor-gsc-month-12.png"],
     tools: ["GSC", "PageSpeed Insights", "Screaming Frog"],
     date: "2026-11-21"
   },

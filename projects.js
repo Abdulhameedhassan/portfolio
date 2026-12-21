@@ -1,5 +1,16 @@
 window.PROJECTS = [
   {
+    id: "dr-zain-vet-clinic-pwa",
+    name: "موقع وتطبيق ويب (PWA) لعيادة بيطرية متنقلة",
+    name_en: "Mobile Vet Clinic Website & Web App (PWA)",
+    description: "تصميم وتطوير موقع لعيادة بيطرية متنقلة يعمل كتطبيق ويب (PWA) لتسهيل الوصول من الموبايل.",
+    description_en: "Designed and built a mobile veterinary clinic website that works as a PWA for easy mobile access.",
+    link: "https://dr-zain-mobile-vet-clinic.vercel.app/",
+    screenshots: ["images/dr-zain-vet-clinic-pwa.png"],
+    tools: ["PWA"],
+    date: "2026-12-20"
+  },
+  {
     id: "ai-portfolio-builder",
     name: "AI Agent لتصميم وتحديث البورتفوليو",
     name_en: "AI Agent for Building & Updating the Portfolio",
