@@ -8,9 +8,9 @@ window.PROFILE = {
   pitch: "أخصائي SEO وGEO في شركة Unique من 2024: سيو تقني وتحليل منافسين وبناء استراتيجيات نمو، وJunior GTM Engineer — ببني وكلاء AI عبر OpenCode.<br>Vibe Coder.",
   pitch_en: "SEO & GEO Specialist at Unique Company since 2024: technical SEO, competitor analysis, and growth strategies — Junior GTM Engineer. I build AI agents with OpenCode.<br>Vibe coder.",
   services: [
-    { label: "On-Page SEO", label_en: "On-Page SEO", desc: "ووردبريس والبرمجة الخاصة (Next.js / PHP / HTML): المحتوى والعناوين والربط الداخلي", desc_en: "WordPress & custom-coded sites (Next.js / PHP / HTML): content, titles, and internal linking" },
-    { label: "Off-Page SEO", label_en: "Off-Page SEO", desc: "ووردبريس والبرمجة الخاصة: بناء باك لينك وإشارات الثقة", desc_en: "WordPress & custom-coded sites: backlinks and authority signals" },
-    { label: "Technical SEO", label_en: "Technical SEO", desc: "ووردبريس فقط: الفهرسة والسرعة والسكيما وإصلاح الأخطاء", desc_en: "WordPress only: indexing, speed, schema, and issue fixes" },
+    { label: "On-Page SEO", label_en: "On-Page SEO", desc: "ووردبريس وبرمجة خاصة: المحتوى والعناوين والربط الداخلي", desc_en: "WordPress & custom-coded: content, titles, and internal linking" },
+    { label: "Off-Page SEO", label_en: "Off-Page SEO", desc: "ووردبريس وبرمجة خاصة: بناء باك لينك وإشارات الثقة", desc_en: "WordPress & custom-coded: backlinks and authority signals" },
+    { label: "Technical SEO", label_en: "Technical SEO", desc: "ووردبريس وبرمجة خاصة: الفهرسة والسرعة والسكيما وإصلاح الأخطاء", desc_en: "WordPress & custom-coded: indexing, speed, schema, and issue fixes" },
     { label: "E-commerce SEO", label_en: "E-commerce SEO", desc: "زد وسلة وشوبيفاي وإيزي أوردر: تحسين الصفحات وتقليل الارتداد واستعادة السلات المتروكة", desc_en: "Zid, Salla, Shopify, and Easy Order: page optimization, lower bounce rate, and cart recovery" }
   ],
   contact: {
@@ -28,6 +28,7 @@ window.TOOLS = [
   { name: "Google Search Console", desc: "مراقبة الظهور والفهرسة وأداء البحث", desc_en: "Monitor search visibility, indexing, and performance" },
   { name: "Google Rich Results Test", desc: "فحص البيانات المنظمة والنتائج الغنية", desc_en: "Test structured data and rich results" },
   { name: "GA4", desc: "تحليل سلوك الزوار والتحويلات", desc_en: "Analyze visitor behavior and conversions" },
+  { name: "Google Tag Manager", desc: "إدارة أكواد التتبع والأحداث بدون تعديل الكود", desc_en: "Manage tracking tags and events without code changes" },
   { name: "Google Keyword Planner", desc: "أبحاث الكلمات وأحجام البحث", desc_en: "Keyword research and search volumes" },
   { name: "Screaming Frog", desc: "زحف الموقع وكشف الأخطاء التقنية", desc_en: "Crawl websites and find technical issues" },
   { name: "Crab", desc: "أداة زحف وتدقيق تقني زي Screaming Frog", desc_en: "Crawler and technical audit tool like Screaming Frog" },
@@ -231,7 +232,7 @@ window.CASES = [
     client: "اتقان (موقع كورسات)",
     client_en: "Etqan (courses website)",
     category: "SEO",
-    period: "2026-07-12 → 2026-10-10",
+    period: "2026-07-12 → 2026-12-18",
     challenge: "موقع كورسات كل الترافيك بتاعه رايح لمقالة عن كورس مجاني هو مش بيقدمه.",
     challenge_en: "Courses website getting all its traffic on an article about a free course it doesn't offer.",
     actions: [
@@ -253,7 +254,10 @@ window.CASES = [
       { label: "إجمالي النقرات", label_en: "Total Clicks", value: "1.48K" },
       { label: "إجمالي الظهور", label_en: "Total Impressions", value: "96.3K" },
       { label: "متوسط CTR", label_en: "Avg CTR", value: "1.5%" },
-      { label: "متوسط الموضع", label_en: "Avg Position", value: "11.4" }
+      { label: "متوسط الموضع", label_en: "Avg Position", value: "11.4" },
+      { label: "النقرات (متابعة: 19 سبتمبر → 18 ديسمبر)", label_en: "Clicks (follow-up: Sep 19 → Dec 18)", value: "205" },
+      { label: "متوسط CTR (متابعة)", label_en: "Avg CTR (follow-up)", value: "0.8%" },
+      { label: "متوسط الموضع (متابعة)", label_en: "Avg Position (follow-up)", value: "10.6" }
     ],
     screenshots: ["images/itqan.png", "images/etqan-gsc-follow-up-2026-12.png"],
     tools: ["GSC"],
@@ -264,7 +268,7 @@ window.CASES = [
     client: "المنصور (موقع خدمات)",
     client_en: "Al-Mansour (services website)",
     category: "SEO",
-    period: "2026-06-30 → 2026-11-21",
+    period: "2026-06-30 → 2026-12-20",
     challenge: "موقع خدمات يعاني من مشاكل تقنية وترافيك أورجانيك ضعيف.",
     challenge_en: "Services website with technical issues and weak organic traffic.",
     actions: [
@@ -284,18 +288,22 @@ window.CASES = [
       "Designed CTA sections in pages and articles to convert visits into inquiries"
     ],
     metrics: [
-      { label: "النقرات (أساس: 30 يونيو ← 28 سبتمبر)", label_en: "Clicks (baseline: Jun 30 → Sep 28)", value: "1.1K" },
+      { label: "النقرات (أساس: 30 يونيو → 28 سبتمبر)", label_en: "Clicks (baseline: Jun 30 → Sep 28)", value: "1.1K" },
       { label: "إجمالي الظهور (أساس)", label_en: "Total Impressions (baseline)", value: "62.8K" },
       { label: "متوسط CTR (أساس)", label_en: "Avg CTR (baseline)", value: "1.7%" },
       { label: "متوسط الموضع (أساس)", label_en: "Avg Position (baseline)", value: "7.2" },
-      { label: "النقرات (متابعة: 23 أغسطس ← 21 نوفمبر)", label_en: "Clicks (follow-up: Aug 23 → Nov 21)", value: "2.03K" },
+      { label: "النقرات (متابعة: 23 أغسطس → 21 نوفمبر)", label_en: "Clicks (follow-up: Aug 23 → Nov 21)", value: "2.03K" },
       { label: "إجمالي الظهور (متابعة)", label_en: "Total Impressions (follow-up)", value: "125K" },
       { label: "متوسط CTR (متابعة)", label_en: "Avg CTR (follow-up)", value: "1.6%" },
-      { label: "متوسط الموضع (متابعة)", label_en: "Avg Position (follow-up)", value: "7" }
+      { label: "متوسط الموضع (متابعة)", label_en: "Avg Position (follow-up)", value: "7" },
+      { label: "النقرات (آخر 28 يوم - متابعة ديسمبر)", label_en: "Clicks (last 28 days - Dec follow-up)", value: "841" },
+      { label: "إجمالي الظهور (آخر 28 يوم)", label_en: "Total Impressions (last 28 days)", value: "52.8K" },
+      { label: "متوسط CTR (آخر 28 يوم)", label_en: "Avg CTR (last 28 days)", value: "1.6%" },
+      { label: "متوسط الموضع (آخر 28 يوم)", label_en: "Avg Position (last 28 days)", value: "7.3" }
     ],
     screenshots: ["images/client-gsc-clicks.png", "images/mansor-pagespeed-mobile-1.png", "images/mansor-pagespeed-mobile-2.png", "images/mansor-crawl-robotstxt-fix.png", "images/mansor-crawl-duplicate-code-fix.png", "images/mansor-gsc-follow-up.png", "images/almansor-gsc-month-12.png"],
     tools: ["GSC", "PageSpeed Insights", "Screaming Frog"],
-    date: "2026-11-21"
+    date: "2026-12-20"
   },
   {
     id: "certified-translation-gsc-baseline-2026-q3",
