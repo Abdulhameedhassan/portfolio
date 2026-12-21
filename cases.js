@@ -255,7 +255,8 @@ window.CASES = [
       { label: "إجمالي الظهور", label_en: "Total Impressions", value: "96.3K" },
       { label: "متوسط CTR", label_en: "Avg CTR", value: "1.5%" },
       { label: "متوسط الموضع", label_en: "Avg Position", value: "11.4" },
-      { label: "النقرات (متابعة: 19 سبتمبر → 18 ديسمبر)", label_en: "Clicks (follow-up: Sep 19 → Dec 18)", value: "205" },
+      { label: "النقرات (متابعة: 19 سبتمبر → 18 ديسمبر)", label_en: "Clicks (follow-up: Sep 19 → Dec 18)", value: "1,620" },
+      { label: "إجمالي الظهور (متابعة: 19 سبتمبر → 18 ديسمبر)", label_en: "Total Impressions (follow-up: Sep 19 → Dec 18)", value: "205K" },
       { label: "متوسط CTR (متابعة)", label_en: "Avg CTR (follow-up)", value: "0.8%" },
       { label: "متوسط الموضع (متابعة)", label_en: "Avg Position (follow-up)", value: "10.6" }
     ],
